@@ -340,7 +340,5 @@ def main():
         except ValueError as e:
             print("Invalid input error:", e)
         except Exception as e:
-            print("Unexpected error:", e)
-
-    
+            print("Unexpected error:", e)    
 main()
